@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Nov 07, 2025 at 08:10 AM
+-- Generation Time: Mar 11, 2026 at 05:26 AM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.16
 
@@ -49,7 +49,7 @@ CREATE TABLE `tbl_aset` (
 --
 
 INSERT INTO `tbl_aset` (`id_aset`, `kode`, `qr_code`, `id_kategori`, `nama_aset`, `tanggal_pembelian`, `nilai_aset`, `id_lokasi`, `detail_aset`, `gambar`, `kondisi`, `aktif`, `created_at`, `updated_at`) VALUES
-(69, 'PC-S-PPLG1-01', 'PC-S-PPLG1-01', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG1', 'Ram 8 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-05 14:38:00', '2025-11-05'),
+(69, 'PC-S-PPLG1-01', 'PC-S-PPLG1-01', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG4', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Kurang Baik', 'y', '2025-11-05 14:38:00', '2026-03-06'),
 (70, 'PC-S-PPLG1-02', 'PC-S-PPLG1-02', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG1', 'Ram 8 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-05 14:38:00', '2025-11-05'),
 (71, 'PC-S-PPLG1-03', 'PC-S-PPLG1-03', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG1', 'Ram 8 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-05 14:38:00', '2025-11-05'),
 (72, 'PC-S-PPLG1-04', 'PC-S-PPLG1-04', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG1', 'Ram 8 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-05 14:38:00', '2025-11-05'),
@@ -355,7 +355,7 @@ INSERT INTO `tbl_aset` (`id_aset`, `kode`, `qr_code`, `id_kategori`, `nama_aset`
 (477, 'PC-S-PPLG2-27', 'PC-S-PPLG2-27', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
 (478, 'PC-S-PPLG2-28', 'PC-S-PPLG2-28', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
 (479, 'PC-S-PPLG2-29', 'PC-S-PPLG2-29', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
-(480, 'PC-S-PPLG2-30', 'PC-S-PPLG2-30', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
+(480, 'PC-S-PPLG2-30', 'PC-S-PPLG2-30', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-12'),
 (481, 'PC-S-PPLG2-31', 'PC-S-PPLG2-31', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
 (482, 'PC-S-PPLG2-32', 'PC-S-PPLG2-32', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
 (483, 'PC-S-PPLG2-33', 'PC-S-PPLG2-33', 12, 'PC Siswa', '2019-11-05', 3500000, 'PPLG2', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'gambar_aset/cpu_siswa.jpg', 'Baik', 'y', '2025-11-06 13:45:11', '2025-11-06'),
@@ -680,7 +680,7 @@ INSERT INTO `tbl_aset` (`id_aset`, `kode`, `qr_code`, `id_kategori`, `nama_aset`
 (997, 'Laptop-S-PPLG4-28', 'Laptop-S-PPLG4-28', 12, 'Laptop Siswa', '2019-11-05', 6000000, 'PPLG4', 'Lenovo Ideapad Ram 4, Prosesor Intel® core™ i3-6006U @ 2.00GHz 1.99GHz, OS Windows 10', 'gambar_aset/laptop.jpg', 'Baik', 'y', '2025-11-06 17:25:46', '2025-11-06'),
 (1001, 'Headphone-X-PPLG4-01', 'Headphone-X-PPLG4-01', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
 (1002, 'Headphone-X-PPLG4-02', 'Headphone-X-PPLG4-02', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
-(1003, 'Headphone-X-PPLG4-03', 'Headphone-X-PPLG4-03', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
+(1003, 'Headphone-X-PPLG4-03', 'Headphone-X-PPLG4-03', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Kurang Baik', 'y', '2025-11-06 17:32:45', '2025-11-13'),
 (1004, 'Headphone-X-PPLG4-04', 'Headphone-X-PPLG4-04', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
 (1005, 'Headphone-X-PPLG4-05', 'Headphone-X-PPLG4-05', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
 (1006, 'Headphone-X-PPLG4-06', 'Headphone-X-PPLG4-06', 12, 'Headphone', '2019-11-05', 60000, 'PPLG4', 'Headphone', 'gambar_aset/headset.jpg', 'Baik', 'y', '2025-11-06 17:32:45', '2025-11-06'),
@@ -923,7 +923,7 @@ CREATE TABLE `tbl_pegawai` (
 
 INSERT INTO `tbl_pegawai` (`nip_pegawai`, `nama_pegawai`, `jenis_kelamin`, `no_telepon`, `status`, `username`, `password`, `aktif`, `created_at`, `updated_at`) VALUES
 (111, 'Admin', 'Laki-laki', 8511111111, 'ADMIN', 'admin', '$2y$10$bM8b27G.Kmn1ixzkz4r4feyESj30FhxCKz19j/lDE0nw2GdD0ah96', 'y', '2025-07-21 18:30:50', '2025-08-16 06:33:22'),
-(123, 'yusfie', 'Laki-laki', 987, 'ADMIN', 'yusfie', '$2y$10$vuPdYwiC.6vK6UmIQGwgiujDgkAG6./YHa6eUKIFlZN9N.raTkxCK', 'y', '2025-11-02 16:28:04', '2025-11-02 16:28:04'),
+(123, 'yusfie', 'Laki-laki', 9879, 'ADMIN', 'yusfie', '$2y$10$vuPdYwiC.6vK6UmIQGwgiujDgkAG6./YHa6eUKIFlZN9N.raTkxCK', 'y', '2025-11-02 16:28:04', '2026-03-06 00:29:53'),
 (666, 'yusfi', 'Laki-laki', 2222222, 'USER', 'yusfi', '$2y$10$8MpLbE4.gDPFYtpOYirAUuReEopD8WMLKoRdR4oKI2Dl3YsYby54a', 'y', '2025-11-02 19:00:22', '2025-11-02 19:00:22');
 
 -- --------------------------------------------------------
@@ -946,6 +946,64 @@ CREATE TABLE `tbl_peminjaman` (
   `status` enum('PROSES','DITERIMA','DITOLAK','SELESAI') COLLATE utf8mb4_general_ci NOT NULL,
   `created_at` datetime NOT NULL,
   `updated_at` datetime NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tbl_peminjaman`
+--
+
+INSERT INTO `tbl_peminjaman` (`id`, `id_pegawai`, `id_aset`, `qr_code`, `jam_peminjaman`, `jam_pengembalian`, `tanggal_peminjaman`, `deadline_pengembalian`, `tanggal_pengembalian`, `keperluan`, `status`, `created_at`, `updated_at`) VALUES
+(35, 111, 480, 'jI5pznlGWjNBerZbEYme', '19:05:00', '21:06:00', '2025-11-09', '2025-11-10', '2025-11-09', 'magang', 'SELESAI', '2025-11-09 19:11:15', '2025-11-09 19:07:12'),
+(36, 111, 1003, 'nR6OoXzeHJxnTCAqcbq9', '11:49:00', '12:50:00', '2025-11-13', '2025-11-13', '2025-11-13', 'magang', 'SELESAI', '2025-11-13 11:11:49', '2025-11-13 11:51:02'),
+(37, 666, 1179, 'DKbyiX8ceNAfRBTgQN1G', '12:52:00', '14:57:00', '2025-11-26', '2025-11-27', '2025-11-26', 'Edukasi Magang', 'SELESAI', '2025-11-26 13:11:01', '2025-11-26 13:18:43'),
+(38, 111, 1178, 'g7bsgYz7pC2xIAaWmSsd', '13:11:00', '15:14:00', '2025-11-26', '2025-11-26', '2025-11-26', 'Kebutuhan Pembelajaran', 'DITERIMA', '2025-11-26 13:11:03', '2026-03-05 22:37:55'),
+(39, 111, 69, '7Mc3eIdRJv9rMnSmtH16', '22:11:00', '23:14:00', '2026-03-05', '2026-03-06', '2026-03-06', 'magang', 'PROSES', '2026-03-05 22:14:16', '2026-03-05 22:14:16');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `tbl_riwayat_aset`
+--
+
+CREATE TABLE `tbl_riwayat_aset` (
+  `id` bigint UNSIGNED NOT NULL,
+  `id_aset` bigint UNSIGNED NOT NULL,
+  `kode_aset` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `nama_aset` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `field_diubah` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `nilai_lama` text COLLATE utf8mb4_general_ci,
+  `nilai_baru` text COLLATE utf8mb4_general_ci,
+  `diubah_oleh` varchar(255) COLLATE utf8mb4_general_ci DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tbl_riwayat_aset`
+--
+
+INSERT INTO `tbl_riwayat_aset` (`id`, `id_aset`, `kode_aset`, `nama_aset`, `field_diubah`, `nilai_lama`, `nilai_baru`, `diubah_oleh`, `created_at`, `updated_at`) VALUES
+(1, 69, 'PC-S-PPLG1-01', 'PC Siswa', 'Kondisi', 'Kurang Baik', 'Rusak', 'Admin', '2026-03-05 16:12:56', '2026-03-05 16:12:56'),
+(2, 69, 'PC-S-PPLG1-01', 'PC Siswa', 'Kondisi', 'Rusak', 'Baik', 'Admin', '2026-03-05 16:17:55', '2026-03-05 16:17:55'),
+(3, 69, 'PC-S-PPLG1-01', 'PC Siswa', 'Keterangan', 'Ram 8 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'Ram 16 GB, Prosesor Intel® core i5-4460 CPU @ 3.20GHz 3.20GHz, OS Windows 10 Pro', 'Admin', '2026-03-05 16:17:55', '2026-03-05 16:17:55'),
+(4, 69, 'PC-S-PPLG1-01', 'PC Siswa', 'Lokasi', 'Lab PPLG1', 'Lab PPLG4', 'Admin', '2026-03-05 16:22:44', '2026-03-05 16:22:44'),
+(5, 69, 'PC-S-PPLG1-01', 'PC Siswa', 'Kondisi', 'Baik', 'Kurang Baik', 'Admin', '2026-03-05 17:29:25', '2026-03-05 17:29:25');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `users`
+--
+
+CREATE TABLE `users` (
+  `id` bigint UNSIGNED NOT NULL,
+  `name` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `email` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `email_verified_at` timestamp NULL DEFAULT NULL,
+  `password` varchar(255) COLLATE utf8mb4_general_ci NOT NULL,
+  `remember_token` varchar(100) COLLATE utf8mb4_general_ci DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
@@ -983,6 +1041,19 @@ ALTER TABLE `tbl_peminjaman`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `tbl_riwayat_aset`
+--
+ALTER TABLE `tbl_riwayat_aset`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `users_email_unique` (`email`);
+
+--
 -- AUTO_INCREMENT for dumped tables
 --
 
@@ -990,7 +1061,7 @@ ALTER TABLE `tbl_peminjaman`
 -- AUTO_INCREMENT for table `tbl_aset`
 --
 ALTER TABLE `tbl_aset`
-  MODIFY `id_aset` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1238;
+  MODIFY `id_aset` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1237;
 
 --
 -- AUTO_INCREMENT for table `tbl_kategori_aset`
@@ -1002,7 +1073,19 @@ ALTER TABLE `tbl_kategori_aset`
 -- AUTO_INCREMENT for table `tbl_peminjaman`
 --
 ALTER TABLE `tbl_peminjaman`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=35;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=40;
+
+--
+-- AUTO_INCREMENT for table `tbl_riwayat_aset`
+--
+ALTER TABLE `tbl_riwayat_aset`
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+
+--
+-- AUTO_INCREMENT for table `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
